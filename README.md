@@ -16,7 +16,7 @@ Use Python 3 and install the notebook dependencies. The pencil sketch operation 
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
 python -m pip install opencv-contrib-python numpy matplotlib notebook
 ```
 
